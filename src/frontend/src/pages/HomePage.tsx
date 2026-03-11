@@ -571,6 +571,59 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Suburbs We Serve */}
+      <section
+        className="section-padding bg-muted/30"
+        aria-labelledby="suburbs-heading"
+      >
+        <div className="container-wide max-w-5xl">
+          <div className="text-center mb-10">
+            <h2
+              id="suburbs-heading"
+              className="font-display text-3xl font-bold text-foreground mb-3"
+            >
+              Melbourne Suburbs We Serve
+            </h2>
+            <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
+              We provide professional end of lease cleaning across all Melbourne
+              suburbs. Click your suburb below for local information and a free
+              quote.
+            </p>
+          </div>
+          <div
+            className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3"
+            data-ocid="suburbs.list"
+          >
+            {[
+              { name: "South Yarra", href: "/suburbs/south-yarra" },
+              { name: "Richmond", href: "/suburbs/richmond" },
+              { name: "Fitzroy", href: "/suburbs/fitzroy" },
+              { name: "St Kilda", href: "/suburbs/st-kilda" },
+              { name: "Northcote", href: "/suburbs/northcote" },
+              { name: "Brunswick", href: "/suburbs/brunswick" },
+              { name: "Carlton", href: "/suburbs/carlton" },
+              { name: "Prahran", href: "/suburbs/prahran" },
+              { name: "Toorak", href: "/suburbs/toorak" },
+              { name: "Hawthorn", href: "/suburbs/hawthorn" },
+              { name: "Box Hill", href: "/suburbs/box-hill" },
+              { name: "Dandenong", href: "/suburbs/dandenong" },
+              { name: "Frankston", href: "/suburbs/frankston" },
+              { name: "Footscray", href: "/suburbs/footscray" },
+              { name: "Docklands", href: "/suburbs/docklands" },
+            ].map((suburb, i) => (
+              <Link
+                key={suburb.href}
+                to={suburb.href}
+                data-ocid={`suburbs.item.${i + 1}`}
+                className="flex items-center justify-center p-3 rounded-lg border border-border bg-background hover:bg-primary hover:text-primary-foreground hover:border-primary transition-all duration-200 text-sm font-medium text-center shadow-sm"
+              >
+                {suburb.name}
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* FAQ Section */}
       <section
         className="section-padding bg-background"

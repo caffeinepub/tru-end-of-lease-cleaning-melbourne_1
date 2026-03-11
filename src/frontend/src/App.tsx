@@ -13,6 +13,21 @@ import EndOfLeasePage from "./pages/services/EndOfLeasePage";
 import KitchenCleaningPage from "./pages/services/KitchenCleaningPage";
 import OvenCleaningPage from "./pages/services/OvenCleaningPage";
 import WindowCleaningPage from "./pages/services/WindowCleaningPage";
+import BoxHillPage from "./pages/suburbs/BoxHillPage";
+import BrunswickPage from "./pages/suburbs/BrunswickPage";
+import CarltonPage from "./pages/suburbs/CarltonPage";
+import DandenongPage from "./pages/suburbs/DandenongPage";
+import DocklandsPage from "./pages/suburbs/DoclandsPage";
+import FitzroyPage from "./pages/suburbs/FitzroyPage";
+import FootscrayPage from "./pages/suburbs/FootscrayPage";
+import FrankstonPage from "./pages/suburbs/FrankstonPage";
+import HawthornPage from "./pages/suburbs/HawthornPage";
+import NorthcotePage from "./pages/suburbs/NorthcotePage";
+import PrahranPage from "./pages/suburbs/PrahranPage";
+import RichmondPage from "./pages/suburbs/RichmondPage";
+import SouthYarraPage from "./pages/suburbs/SouthYarraPage";
+import StKildaPage from "./pages/suburbs/StKildaPage";
+import ToorakPage from "./pages/suburbs/ToorakPage";
 
 export default function App() {
   return (
@@ -52,6 +67,22 @@ export default function App() {
             />
             <Route path="about" element={<AboutPage />} />
             <Route path="contact" element={<ContactPage />} />
+            {/* Suburb Pages */}
+            <Route path="suburbs/south-yarra" element={<SouthYarraPage />} />
+            <Route path="suburbs/richmond" element={<RichmondPage />} />
+            <Route path="suburbs/fitzroy" element={<FitzroyPage />} />
+            <Route path="suburbs/st-kilda" element={<StKildaPage />} />
+            <Route path="suburbs/northcote" element={<NorthcotePage />} />
+            <Route path="suburbs/brunswick" element={<BrunswickPage />} />
+            <Route path="suburbs/carlton" element={<CarltonPage />} />
+            <Route path="suburbs/prahran" element={<PrahranPage />} />
+            <Route path="suburbs/toorak" element={<ToorakPage />} />
+            <Route path="suburbs/hawthorn" element={<HawthornPage />} />
+            <Route path="suburbs/box-hill" element={<BoxHillPage />} />
+            <Route path="suburbs/dandenong" element={<DandenongPage />} />
+            <Route path="suburbs/frankston" element={<FrankstonPage />} />
+            <Route path="suburbs/footscray" element={<FootscrayPage />} />
+            <Route path="suburbs/docklands" element={<DocklandsPage />} />
           </Route>
         </Routes>
       </BrowserRouter>
