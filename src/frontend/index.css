@@ -1,0 +1,83 @@
+@font-face {
+  font-family: 'Cabinet Grotesk';
+  src: url('/assets/fonts/CabinetGrotesk-Variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'General Sans';
+  src: url('/assets/fonts/GeneralSans-Variable.woff2') format('woff2');
+  font-weight: 200 700;
+  font-display: swap;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0.99 0.002 240;
+    --foreground: 0.18 0.04 240;
+    --card: 1 0 0;
+    --card-foreground: 0.18 0.04 240;
+    --popover: 1 0 0;
+    --popover-foreground: 0.18 0.04 240;
+    --primary: 0.28 0.12 255;
+    --primary-foreground: 0.98 0 0;
+    --secondary: 0.94 0.03 240;
+    --secondary-foreground: 0.28 0.12 255;
+    --muted: 0.94 0.02 240;
+    --muted-foreground: 0.52 0.05 240;
+    --accent: 0.55 0.18 225;
+    --accent-foreground: 0.98 0 0;
+    --destructive: 0.53 0.22 25;
+    --destructive-foreground: 0.98 0 0;
+    --border: 0.88 0.03 240;
+    --input: 0.88 0.03 240;
+    --ring: 0.55 0.18 225;
+    --radius: 0.5rem;
+    --chart-1: 0.55 0.18 225;
+    --chart-2: 0.65 0.15 160;
+    --chart-3: 0.70 0.15 65;
+    --chart-4: 0.60 0.18 300;
+    --chart-5: 0.55 0.18 15;
+    --sidebar: 0.28 0.12 255;
+    --sidebar-foreground: 0.98 0 0;
+    --sidebar-primary: 0.55 0.18 225;
+    --sidebar-primary-foreground: 0.98 0 0;
+    --sidebar-accent: 0.35 0.10 255;
+    --sidebar-accent-foreground: 0.98 0 0;
+    --sidebar-border: 0.35 0.10 255;
+    --sidebar-ring: 0.55 0.18 225;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-bold;
+  }
+}
+
+@layer utilities {
+  .section-padding {
+    @apply py-16 px-4 sm:px-6 lg:px-8;
+  }
+  .container-wide {
+    @apply max-w-7xl mx-auto;
+  }
+  .gradient-hero {
+    background: linear-gradient(135deg, oklch(0.20 0.12 255) 0%, oklch(0.32 0.14 255) 50%, oklch(0.45 0.18 225) 100%);
+  }
+  .gradient-cta {
+    background: linear-gradient(135deg, oklch(0.28 0.12 255) 0%, oklch(0.50 0.18 225) 100%);
+  }
+}
